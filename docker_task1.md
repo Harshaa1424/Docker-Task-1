@@ -128,3 +128,11 @@ Commercial support is available at
 <p><em>Thank you for using nginx.</em></p>
 </body>
 </html>
+[ec2-user@ip-172-31-45-247 ~]$ sudo docker images
+REPOSITORY   TAG       IMAGE ID       CREATED      SIZE
+nginx        latest    ad5708199ec7   9 days ago   192MB
+[ec2-user@ip-172-31-45-247 ~]$ sudo docker volume ls
+DRIVER    VOLUME NAME
+local     mydata
+[ec2-user@ip-172-31-45-247 ~]$ sudo docker run -d --name testvol -v mydata:/usr/share/nginx/html nginx
+a7d5e5d9c1a978c1fc917355f5608dcf8245c138e7633e87991d28e04d89dde6
